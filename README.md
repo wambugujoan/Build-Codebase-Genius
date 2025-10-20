@@ -1,53 +1,101 @@
-# Agentic-AI
+ 🧠 Build Codebase Genius
+An Agentic AI-Powered Code Documentation System
 
-This repository contains AI-powered coding tools and projects, with a focus on the Jac programming language and advanced AI assistance for software development.
+Build Codebase Genius is an AI-powered multi-agent system that automatically generates clear, professional documentation for any software repository.
+It’s inspired by the byLLM Task Manager project by Jaseci Labs and demonstrates how agentic systems can analyze, interpret, and document complex codebases intelligently.
 
-## Projects
+🚀 Features
 
-### Aider-Genius
-An enhanced version of Aider (AI pair programming tool) specifically adapted for the Jac programming language ecosystem. It introduces **Genius Mode**, a sophisticated agentic workflow for planning, coding, and validating software projects.
+🤖 AI-Driven Documentation: Uses LLMs (like Gemini or OpenAI models) to describe code structure, functions, and dependencies.
 
-See the [Aider-Genius README](./aider-genius/README.md) for detailed information about this project.
+🧩 Multi-Agent Architecture: Each agent handles a specific task — code parsing, summarization, and formatting.
 
----
+🧱 Jac-Based Backend: Built using Jaseci’s Jac language for agent orchestration.
 
-### Content Creator
-An agentic, modular content creation pipeline built with Jac and Python. This project automates the generation of trending topics, detailed articles, and media assets using a graph-based workflow and multiple specialized agents.
+💬 Interactive Frontend: Streamlit interface for chatting with the documentation generator.
 
-See the [Content Creator README](./content_creator/README.md) for more details.
+🔐 Environment-Based Config: Supports .env configuration for LLM API keys.
 
----
+⚙️ Setup Guide
+1️⃣ Clone the Repository
+git clone https://github.com/wambugujoan/Build-Codebase-Genius.git
 
-### Interview Platform
-This module provides functionality for generating and managing interview questions for candidates and companies. It includes workflows for orchestrating interviews using Jac.
+cd Build-Codebase-Genius
 
-See the [Interview Platform README](./interview_platform/README.md) for more details.
+2️⃣ Create a Virtual Environment
+python -m venv venv
+venv\Scripts\activate  # On Windows
+# or
+source venv/bin/activate  # On macOS/Linux
 
----
+3️⃣ Install Dependencies
+pip install -r requirements.txt
 
-### JAC GPT
-A sophisticated AI chatbot built with Jac that specializes in helping users with Jac programming language questions and Jaseci ecosystem guidance. It features intelligent routing, persistent chat sessions, and a document retrieval system.
+4️⃣ Set Up Environment Variables
 
-See the [JAC GPT README](./jac-gpt/README.md) for more details.
+Create a .env file in the project root with your Gemini or OpenAI API key:
 
----
+GEMINI_API_KEY=your_gemini_key_here
+# or if using OpenAI
+OPENAI_API_KEY=your_openai_key_here
 
-### Task Manager using JIVAS and byLLM
-The **Task Manager** is a simple Single-Agentic Application built to demonstrate how agent-based systems can be created in the **Jaseci ecosystem**. It is implemented in two different ways:
+5️⃣ Run the Backend (Jac Server)
+cd BE/v1
+jac serve main.jac
 
-- **[JIVAS](https://github.com/TrueSelph/jivas)** – Jaseci’s agent framework
-- **[byLLM (Meaning-Typed Programming)](https://www.jac-lang.org/learn/jac-byllm/with_llm)** – a tool-centric agentic framework
 
-See the [Task Manager README](./task_manager/README.md) for more details.
+The backend runs at:
+🌐 http://localhost:8000
 
----
+6️⃣ Run the Frontend (Streamlit)
+cd ../../FE
+streamlit run app.py
 
-### FriendZone - MTP Integrated
-A project demonstrating the integration of Meaning-Typed Programming (MTP) for building intelligent, agentic systems.
 
----
+Open your browser to interact with the AI documentation system.
 
-### Jac-MCP Chatbot
-A multimodal AI chatbot capable of interacting with documents, images, and videos. It leverages Jac's Object Spatial Programming, Mean Typed Programming, and Model Context Protocol to create a modular and intelligent system.
+🧩 Tech Stack
+Component	Technology
+Backend	Jaseci / Jac
+Frontend	Streamlit
+Language Models	Gemini / OpenAI
+Environment	Python 3.10+
+💡 Example Use Case
 
-See the [Jac-MCP Chatbot README](./jac-mcp-chatbot/README.md) for more details."# Build-Codebase-Genius" 
+Upload a Python, Dart, or JavaScript project, and Codebase Genius will:
+
+Parse the files.
+
+Identify functions, classes, and dependencies.
+
+Generate clear explanations and structured documentation.
+
+📁 Project Structure
+Build-Codebase-Genius/
+│
+├── BE/                  # Backend (Jac)
+│   ├── v1/              # Version 1 - Recommended
+│   └── v2/              # Version 2 - Alternate build
+│
+├── FE/                  # Frontend (Streamlit app)
+│
+├── venv/                # Virtual environment
+│
+├── .env                 # API keys
+├── requirements.txt
+└── README.md
+
+🧠 Future Improvements
+
+Add automated API documentation generation
+
+Integrate with GitHub Actions for continuous updates
+
+Enable multi-language support (Python, Dart, Kotlin)
+
+👩‍💻 Author
+
+Joan Wambugu
+📍 Nairobi, Kenya
+💼 ICT & Software Development Enthusiast
+🔗 GitHub Profile
